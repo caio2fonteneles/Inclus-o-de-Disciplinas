@@ -1,0 +1,9 @@
+CREATE DATABASE escola;
+
+USE escola;
+
+CREATE TABLE disciplina (
+    sigla VARCHAR(10) PRIMARY KEY,
+    nome VARCHAR(100),
+    carga_horaria INT
+);
