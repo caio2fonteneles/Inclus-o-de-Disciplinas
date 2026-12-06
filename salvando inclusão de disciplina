@@ -1,0 +1,19 @@
+
+<?php
+
+$conexao = mysqli_connect("localhost", "root", "", "escola");
+
+$sigla = $_POST["sigla"];
+$nome = $_POST["nome"];
+$carga = $_POST["carga_horaria"];
+
+$sql = "INSERT INTO disciplina (sigla, nome, carga_horaria)
+        VALUES ('$sigla', '$nome', '$carga')";
+
+mysqli_query($conexao, $sql);
+
+echo "Disciplina cadastrada com sucesso!";
+
+mysqli_close($conexao);
+
+?>
